@@ -1,0 +1,4 @@
+Account Number : 12345 | Name : John | Money : 5000
+Account Number : 67890 | Name : Alice | Money : 10000
+Account Number : 11111 | Name : Paul | Money : 1020
+Account Number : 22222 | Name : Lily | Money : 3990
